@@ -44,6 +44,12 @@ Quellen: Buch "Practical Python Data Wrangling & Data Quality"<br>
 ## Teil II - Einführung in Technologien für Big Data
 Quellen: Videos in Moodle
 * KE 5 : 
+** Einführung Part II (40 Minuten)
+** Teil 1 (28 Minuten)
+** Teil 2 (13 Minuten)
+** Teil 3 (18 Minuten)
+** Teil 4 (22 Minuten)
+** Teil 5 (13 Minuten)
 * KE 6 : 
 * KE 7 :
 
